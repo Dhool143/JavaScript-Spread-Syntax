@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spread Syntax Assignment</title>
+</head>
+<body>
+    
+    <script>
+        // Initialize the Function Argument Expansion ---
+
+         function sum(a, b, c) {
+            return a + b + c;
+        }
+        const numbers = [10, 20, 30];
+        console.log("(Sum):", sum(...numbers));
+
+        // ---Merging Arrays ---
+
+        const array1 = [1, 2, 3];
+        const array2 = [4, 5, 6];
+        const mergedArray = [...array1, ...array2];
+        console.log("(Merged):", mergedArray);
+
+        // -- Array Element Insertion ---
+
+        const colors = ['red', 'green', 'blue'];
+        const extendedColors = ['yellow', ...colors, 'purple'];
+        console.log("(Extended):", extendedColors);
+
+        // --- Cloning and Modifying Objects ---
+        const person = { name: 'John', age: 30 };
+        const newPerson = { ...person, name: 'Jane', gender: 'female' };
+        
+        console.log("(Original):", person);
+        console.log("(Modified Clone):", newPerson);
+
+        // Combining Objects into two object---
+        const object1 = { a: 1, b: 2 };
+        const object2 = { b: 3, c: 4 };
+        const combinedObject = { ...object1, ...object2 };
+        console.log("(Combined):", combinedObject);
+    </script>
+</body>
+</html>
